@@ -1,1 +1,1 @@
-Welcome to the genesis wiki!
+## Genesis: The Peer-to-Peer Payment Ecosystem for Business And E-Commerce https://genesisnetwork.io/
